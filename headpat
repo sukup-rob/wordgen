@@ -1,0 +1,10 @@
+#usr/bin/sh
+if test -f "$1" ; then
+    touch $1
+    touch $1
+    touch $1
+    touch $1
+    echo "ctyrikrat jsme pohladili tenhle soubor!"
+    else
+        echo "tuhle file jsme nenasli :("
+fi

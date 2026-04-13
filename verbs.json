@@ -1,0 +1,14 @@
+{
+  "asks": ["queries", "questions", "guesses", "searches", "hints", "petitions", "challenges", "inquires", "coaxes", "surveys", "interrogates", "requests", "interrupts"],
+  "responds": ["interjects", "demands", "dictates", "retorts", "claims", "replies", "orders", "declares", "explains", "deadpans", "informs"],
+  "whispers": ["mutters", "murmurs", "utters", "stutters", "confesses", "sighs", "hints", "admits", "mumbles", "stammers", "gasps", "breathes"],
+  "argues": ["scolds", "corrects", "chides", "goads", "counters", "teases", "rambles", "proposes", "realises", "recalls", "insists", "threatens", "reprimands", "taunts"],
+  "thinks": ["muses", "contemplates", "wonders", "describes", "ponders", "concludes", "voices", "expresses", "affirms", "assures"],
+  "states": ["mentions", "suggests", "ruminates", "offers", "remarks", "comments", "notes", "assesses", "observes"],
+  "complains": ["grunts", "sneers", "denies", "grumbles", "moans", "groans", "grouses", "snarks", "balks", "laments", "coaxes", "gripes"],
+  "agrees": ["relents", "concedes", "confirms", "acknowledges", "compromises", "emphasises", "submits", "apologises", "settles", "promises", "acquiesces"],
+  "cries": ["sobs", "sniffs", "wails", "whimpers", "coughs", "chokes", "pleads", "begs", "consoles", "hisses", "beseeches", "croaks"],
+  "cheers": ["exclaims", "laughs", "beams", "praises", "commends", "gushes", "belts", "roars", "blurts", "yells", "sings", "jests", "chirps", "crows", "touts", "applauds"],
+  "shouts": ["heralds", "announces", "warns", "yells", "shouts", "rants", "thunders", "howls", "summons", "seethes"],
+  "whines": ["lies", "blathers", "mourns", "complains", "protests", "provokes", "cajoles", "urges", "nags", "rants", "seethes", "pesters"]
+}

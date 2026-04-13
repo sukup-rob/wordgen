@@ -1,0 +1,4 @@
+#!/bin/bash
+file_names=($(ls))
+
+echo "${file_names[@]}" > output.out

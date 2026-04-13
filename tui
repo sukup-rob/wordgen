@@ -1,0 +1,20 @@
+#!/bin/bash
+
+# Initialize the curses library
+curses -f
+
+while true; do
+  # Draw some content on the screen
+  clear && echo "Hello, World!" || break
+
+  # Wait for user input
+  read -n1
+
+  case $REPLY in
+    q) exit;;          # Quitting the application
+    h) echo "Help message";break;; # Display help message and break out of loop
+    *)                ;;
+  esac
+done
+
+curses -v

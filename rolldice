@@ -1,0 +1,26 @@
+#!/bin/bash
+
+PRINTHELP(){
+   	printf '%s' "accepts numery arguments as weights. zero, negative numbers and non-numery arguments arent handled."
+}
+
+i=0;
+sum=0;
+
+while [ $# -gt $i ] ; do # counting sum
+	i=$((i+1));
+	sum=$((sum+${!i}))
+done
+
+dicethrow=$((RANDOM % sum)) # throwing dice
+
+i=0;
+sum=0;
+
+while [ $# -gt $i ] && [ $dicethrow -ge $sum ] ; do # deciding
+	i=$((i+1));
+	sum=$((sum+${!i}))
+done
+
+echo $i # output
+

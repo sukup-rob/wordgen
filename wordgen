@@ -1,0 +1,47 @@
+#!/bin/bash
+
+PRINTHELP(){
+    printf '%s' "Vowel, Proper, Click, Hiss ... ./wordgen h v v p v c"
+}
+
+# echoes a random number from 2 to argument+1.
+randomnum(){
+    printf $(((RANDOM % $1) + 2))
+}
+
+# prints a random letter from an arguemnt array. first arg is sum num of letters.
+PRINTletter(){
+    num=$(randomnum "$1")
+    printf '%s' "${!num}"
+}
+
+beClever(){
+	bash ./rolldice 2 3 5
+}
+
+vowel="6 A E Y O U Y"
+proper="10 B D DH G H HH J M N V"
+click="5 P T TH K GH"
+hiss="4 F Z C CH"
+
+if [ "$1" == "--auto" ] || [ $# -eq 0 ] ; then 
+	beClever
+	exit 0
+else
+	while [ $# -gt 0 ] ; do
+	i=$((i+1));
+	case $1 in 
+        "-h" 	) PRINTHELP ; exit 1 ;;
+		"--help") PRINTHELP ; exit 1 ;;
+		"v" 	) PRINTletter $vowel  ;;
+		"p"     ) PRINTletter $proper ;;
+		"c"	    ) PRINTletter $click ;;
+		"h"	    ) PRINTletter $hiss ;;
+		*	    ) true ;;
+	esac
+		if [ $# -ne 0 ] ; then shift
+    	else echo "something went wrong parsing arguments." >&2 ; exit 1 ; fi
+	done
+fi
+
+echo 
